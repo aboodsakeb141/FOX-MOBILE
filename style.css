@@ -1,0 +1,262 @@
+ body {
+        font-family: Arial, sans-serif;
+        background-color: rgb(240, 240, 240);
+        margin: 0;
+        padding: 0;
+        background-color: rgb(255, 255, 255); 
+         
+    
+       
+    }
+    #title {
+        font-weight: bold;
+        color: rgb(255, 255, 255);
+        background-color: #ef6e00;;
+        text-align: center;
+        border-radius: 15px;
+        padding: 20px;
+  text-shadow: 4px 4px 5px rgba(0,0,0,0.5);
+        padding-top: 50px;
+    } 
+    #title:hover {color: #ffffff;
+    transform: scale(1.1); 
+    transition: 0.3s;
+    
+}
+
+
+        .continer-product {
+            display: flex;
+            gap: 50px;
+            justify-content:center;
+            margin-left: -20px;
+            padding-right: 250px;
+    }
+
+    .product-card {
+        border: 1px solid black ;
+        border-radius: 10px;
+        padding: 10px;
+        text-align: center;
+        width: 250px;
+        box-shadow: 0 4px 15px ;
+        transition: 0.3s;
+        overflow: hidden;
+        background-color:#ef6e00;
+        margin: 50px;
+       perspective: 1000px;
+
+
+    }
+    .product-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+            margin-top: 10PX;
+    }
+
+    .product-card p {
+        font-size: 18px;
+        color: rgb(0, 0, 0);
+    }
+    .product-card a{
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        border: 7px solid black;
+        background-color: black;
+        color: white;
+        border-radius: 5px;
+      margin: 3%;
+      
+    }
+ .form-section {
+    background-color: #ef6e00;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 5px 5px;
+    margin-top: 150px;
+    border-radius: 25px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+     #img1 {
+        border-radius: 50px;
+            height: auto;
+            float: right;
+            margin-top: 50px;
+            margin-right: -200px;
+     width: 13%;    
+     
+       animation: logoRotation 8s linear infinite; /* استدعاء الأنيميشن */
+        }
+        @keyframes logoRotation {
+    0% {
+        transform: translateX(-50%) rotate(0deg); /* البداية بدون دوران */  
+    }
+    100% {
+        transform: translateX(-50%) rotate(360deg); /* دوران 360 درجة */
+    }
+}
+        #img2 {
+           border-radius: 150px;
+            height: auto;
+            float: left;
+            margin-top: 50px;
+            margin-left: 120px; 
+        width: 13%;
+          animation: logoRotation 8s linear infinite; /* استدعاء الأنيميشن */
+        }
+        @keyframes logoRotation {
+    0% {
+        transform: translateX(-50%) rotate(0deg); /* البداية بدون دوران */
+    }
+    100% {
+        transform: translateX(-50%) rotate(360deg); /* دوران 360 درجة */
+    }
+}
+        
+.product-card {
+  width: 250px;
+  height: 350px;
+  perspective: 1000px; 
+  margin: 20px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+
+.product-card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  backface-visibility: hidden; 
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.card-front {
+  background-color: #fff;
+}
+
+
+.card-back {
+  background-color: #f87800;
+  color: white;
+  transform: rotateY(180deg); 
+}
+.form-section input{
+    margin: 10px 0;
+    padding: 8px 12px;
+    width: 80%;
+    max-width: 300px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    margin-top: 50px;
+}
+.form-section input:focus {
+    outline: none;
+    box-shadow: 0 0 5px #000;
+    border: 1px solid #000;
+}
+#logo3 {
+   position: absolute; 
+    bottom: 10px;       
+    left: 43%;         
+    transform: translateX(-50%); 
+    width: 11%;      
+    border-radius: 20px; 
+    border: 10px groove  #ff7b00;
+     animation: moveUpDown 2s ease-in-out infinite; /* التأثير يستمر بلا نهاية */
+ 
+}
+  @keyframes moveUpDown {
+        0% {
+            transform: translateY(0); /* يبدأ من مكانه الأصلي */
+        }
+        50% {
+            transform: translateY(-20px); /* يتحرك لأعلى بمقدار 20px */
+        }
+        100% {
+            transform: translateY(0); /* يعود لمكانه الأصلي */
+        }
+    }
+
+.card-back p {
+  gap: 10px ;
+    margin: 10px ;
+}
+#submit {
+    background-color: #ffffff;        
+    color: #ef6e00;        
+    border: none;
+    padding: 10px 25px;
+    font-size: 14px;
+    border-radius: 5px;
+    margin-top: 20px;
+    
+}
+#submit:hover {
+    background-color: #000000;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    
+  
+}
+
+.bar {
+    position: fixed;   /* يجعل الشريط ثابتًا أثناء التمرير */
+    top: 0;            /* أعلى الصفحة */
+    left: 0;           /* يبدأ من اليسار */
+    width: 100%;       /* يغطي كامل عرض الصفحة */
+    background-color: #ef6e00;
+    display: flex;     /* لتوزيع الروابط بشكل أفقي */
+    justify-content: space-around; /* تباعد متساوي بين الروابط */
+    align-items: center; /* محاذاة عمودية للروابط */
+    padding: 5px 0;   /* مسافة داخلية للشريط */
+   border-radius: 15px;  
+  z-index: 1000;     /* يبقى فوق باقي العناصر */
+}
+.bar a {
+    text-decoration: none; 
+    color:#ef6e00;        
+    font-weight: bold;     
+    padding: 6px 16px;    
+    transition: 0.3s;
+border-radius: 5px;
+ border: none;
+  background-color:  #ffffff;
+margin-left: 20px;
+  text-shadow: 0px 0px 1px rgba(0,0,0,0.5);
+}   
+.bar a:hover {
+    background-color: #000000;
+    color: #ef6e00;
+    transform: scale(1.1);
+}
+.product-card a:hover {
+     background-color: #000000;
+    color: #ef6e00;
+    transform: scale(1.1);
+}
